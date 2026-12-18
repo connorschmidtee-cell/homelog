@@ -1,0 +1,9 @@
+{
+  "name": "homelog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 scripts/serve.py"
+  }
+}
